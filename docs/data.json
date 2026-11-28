@@ -1,37 +1,7 @@
 {
- "updated": "2026-11-27T05:59:13+00:00",
+ "updated": "2026-11-28T05:54:29+00:00",
  "source": "Open Data Euskadi (CC BY 4.0)",
  "items": [
-  {
-   "title": "TECNOLOGIA ESPACIAL. ESA BIC Euskadi es el programa o centro de incubación de negocios (BIC) de la Agencia Espacial Europea (ESA) en…",
-   "org": "Investigación e Innovación (RTD)",
-   "area": "Investigación e innovación",
-   "dificultad": "media",
-   "perfil": "Todos",
-   "start": "2026-11-05",
-   "end": "2026-11-27",
-   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/esabicdeialdia2026/web01-s1leheki/es/",
-   "resumen": "TECNOLOGIA ESPACIAL. ESA BIC Euskadi es el programa o centro de incubación de negocios (BIC) de la Agencia Espacial Europea (ESA) en Euskadi. Tiene convocadas hasta el 27.11.2026 ayudas financieras y de acompañamiento especializado para empresas innovadoras dedicadas a este sector.",
-   "title_full": "TECNOLOGIA ESPACIAL. ESA BIC Euskadi es el programa o centro de incubación de negocios (BIC) de la Agencia Espacial Europea (ESA) en Euskadi. Tiene convocadas hasta el 27.11.2026 ayudas financieras y de acompañamiento especializado para empresas innovadoras dedicadas a este sector.",
-   "title_eu": "ESPAZIOKO TEKNOLOGIA. ESA BIC Euskadi Europako Espazio Agentziaren (ESA) negozio inkubazio zentroaren (BIC) programa da…",
-   "eu_auto": true,
-   "org_eu": "Ikerketa eta Berrikuntza (I+G)",
-   "slug": "tecnologia-espacial-esa-bic-euskadi-es-el-programa-o-centro-e3c632"
-  },
-  {
-   "title": "Ayudas para proyectos de empleo local- 2026",
-   "org": "Lanbide - Servicio Público Vasco de Empleo",
-   "area": "Empleo y formación",
-   "dificultad": "media",
-   "perfil": "Todos",
-   "start": "2026-10-28",
-   "end": "2026-11-27",
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/lpeel-2026/weblan00-content/es/",
-   "title_eu": "Tokiko enplegu proiektuetarako laguntzak - 2026",
-   "eu_auto": true,
-   "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "ayudas-para-proyectos-de-empleo-local-2026-70c506"
-  },
   {
    "title": "Ayudas a las agrupaciones de personas productoras agrarias y forestales 2026 incluidas en el PEPAC 2023-2027",
    "org": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
@@ -1452,6 +1422,38 @@
    "eu_auto": true,
    "org_eu": "Eskualdeko Politika (REGIO)",
    "slug": "politica-de-cohesion-y-su-difusion-la-ue-lanza-una-convocato-8902b3"
+  },
+  {
+   "title": "Subvenciones, para el año 2027, destinadas a empresas, entidades privadas, cooperativas y entidades sin ánimo de lucro para la contratación…",
+   "org": "Emakunde - Instituto Vasco de la Mujer",
+   "area": "Empresa y emprendimiento",
+   "dificultad": "media",
+   "perfil": "Entidades",
+   "start": "2026-11-27",
+   "end": "2027-01-13",
+   "url": "https://www.emakunde.euskadi.eus/ayuda_subvencion/2026/enp-2027/webema01-contentemakunde/es/",
+   "resumen": "Subvenciones, para el año 2027, destinadas a empresas, entidades privadas, cooperativas y entidades sin ánimo de lucro para la contratación de consultoras homologadas por Emakunde-Instituto Vasco de la Mujer, con el fin de realizar diagnósticos y planes de igualdad de mujeres y hombres, impartir formación en materia de igualdad y promover la implantación de las medidas previstas en dichos planes, todo ello en el marco del régimen de ayudas de minimis.",
+   "title_full": "Subvenciones, para el año 2027, destinadas a empresas, entidades privadas, cooperativas y entidades sin ánimo de lucro para la contratación de consultoras homologadas por Emakunde-Instituto Vasco de la Mujer, con el fin de realizar diagnósticos y planes de igualdad de mujeres y hombres, impartir formación en materia de igualdad y promover la implantación de las medidas previstas en dichos planes, todo ello en el marco del régimen de ayudas de minimis.",
+   "title_eu": "2027rako diru-laguntzak, enpresentzat, entitate pribatuentzat, kooperatibentzat eta irabazi asmorik gabeko entitateentzat, kontrataziorako…",
+   "eu_auto": true,
+   "org_eu": "Emakunde - Emakumearen Euskal Erakundea",
+   "slug": "subvenciones-para-el-ano-2027-destinadas-a-empresas-entidade-0af766"
+  },
+  {
+   "title": "(PREVENCIÓN COMPORTAMIENTOS VIOLENTOS) Subvenciones a organizaciones, asociaciones y fundaciones que impulsen y promuevan acciones de…",
+   "org": "Emakunde - Instituto Vasco de la Mujer",
+   "area": "Otras",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2026-11-27",
+   "end": "2027-01-13",
+   "url": "https://www.emakunde.euskadi.eus/ayuda_subvencion/2026/ind-2027/webema01-contentemakunde/es/",
+   "resumen": "(PREVENCIÓN COMPORTAMIENTOS VIOLENTOS) Subvenciones a organizaciones, asociaciones y fundaciones que impulsen y promuevan acciones de sensibilización y/o de prevención de la violencia machista contra las mujeres durante el año 2027.",
+   "title_full": "(PREVENCIÓN COMPORTAMIENTOS VIOLENTOS) Subvenciones a organizaciones, asociaciones y fundaciones que impulsen y promuevan acciones de sensibilización y/o de prevención de la violencia machista contra las mujeres durante el año 2027.",
+   "title_eu": "(JOKABIDE BIOLENTZOA PREBENITZEA) Indarkeriaren aurkako ekintzak sustatzen eta bultzatzen dituzten erakundeei, elkarteei eta fundazioei…",
+   "eu_auto": true,
+   "org_eu": "Emakunde - Emakumearen Euskal Erakundea",
+   "slug": "prevencion-comportamientos-violentos-subvenciones-a-organiza-def18c"
   },
   {
    "title": "EVE - Programa de ayudas a actuaciones en eficiencia energética en la industria.",
