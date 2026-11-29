@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T05:54:29+00:00",
+ "updated": "2026-11-29T05:56:11+00:00",
  "source": "Open Data Euskadi (CC BY 4.0)",
  "items": [
   {
@@ -354,6 +354,20 @@
    "eu_auto": true,
    "org_eu": "Hezkuntza",
    "slug": "plazas-para-la-realizacion-durante-el-verano-de-2027-de-curs-2b76ac"
+  },
+  {
+   "title": "Ayudas al mantenimiento de puestos de trabajo de personas con discapacidad en centros especiales de empleo 2027",
+   "org": "Lanbide - Servicio Público Vasco de Empleo",
+   "area": "Empleo y formación",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2026-12-01",
+   "end": "2026-12-18",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/ceesa-2027/weblan00-content/es/",
+   "title_eu": "Desgaitasuna duten pertsonen lanpostuak enplegu-zentro berezietan mantentzeko laguntzak 2027",
+   "eu_auto": true,
+   "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
+   "slug": "ayudas-al-mantenimiento-de-puestos-de-trabajo-de-personas-co-5ed72c"
   },
   {
    "title": "Procedimiento para el reconocimiento de las ayudas correspondientes al programa FSE+2021-2027 de Asistencia Material Básica correspondiente…",
