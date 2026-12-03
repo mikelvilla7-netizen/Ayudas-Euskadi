@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:11:54+00:00",
+ "updated": "2026-12-03T07:22:54+00:00",
  "source": "Open Data Euskadi (CC BY 4.0)",
  "items": [
   {
@@ -643,6 +643,22 @@
    "slug": "medio-ambiente-urbano-y-feder-ayudas-mediante-el-fondo-europ-f75bbc"
   },
   {
+   "title": "VOLUNTARIADO. Cuerpo Europeo de Solidaridad (ESC), Convocatoria para 2027. La UE financiará actividades de voluntariado juvenil ligadas a…",
+   "org": "Empleo, Asuntos Sociales e Inclusión (EMPL)",
+   "area": "Familias y educación",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2026-12-02",
+   "end": "2026-12-31",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/bolondreskidegoarendeiald/web01-s1leheki/es/",
+   "resumen": "VOLUNTARIADO. Cuerpo Europeo de Solidaridad (ESC), Convocatoria para 2027. La UE financiará actividades de voluntariado juvenil ligadas a sostenibilidad ambiental, capacidades y alfabetización digital, inclusión y diversidad,  ciudadanía activa y otros retos sociales.",
+   "title_full": "VOLUNTARIADO. Cuerpo Europeo de Solidaridad (ESC), Convocatoria para 2027. La UE financiará actividades de voluntariado juvenil ligadas a sostenibilidad ambiental, capacidades y alfabetización digital, inclusión y diversidad,  ciudadanía activa y otros retos sociales.",
+   "title_eu": "BOLUNTARIOTZA. Europako Elkartasun Korpusa (EEK), 2027rako deialdia. EBk honako hauekin lotutako gazte-boluntariotzako jarduerak…",
+   "eu_auto": true,
+   "org_eu": "Enplegua, Gizarte Gaiak eta Inklusioa (ENPL)",
+   "slug": "voluntariado-cuerpo-europeo-de-solidaridad-esc-convocatoria-034fc8"
+  },
+  {
    "title": "Bono Social Térmico 2025",
    "org": "Bienestar, Juventud y Reto Demográfico",
    "area": "Familias y educación",
@@ -751,6 +767,22 @@
    "slug": "ayudas-al-fomento-del-empleo-de-personas-con-discapacidad-en-0a48e2"
   },
   {
+   "title": "DIFUSIÓN MEDIÁTICA DE ASUNTOS DE LA UE. La UE ha dado información sobre las ayudas para estos fines, para medios audiovisuales y digitales…",
+   "org": "Empresa e Industria (ENTR)",
+   "area": "Empleo y formación",
+   "dificultad": "media",
+   "perfil": "Empresas",
+   "start": "2026-12-02",
+   "end": "2026-12-31",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/ebrengaienzabalkuntzamedi/web01-s1leheki/es/",
+   "resumen": "DIFUSIÓN MEDIÁTICA DE ASUNTOS DE LA UE. La UE ha dado información sobre las ayudas para estos fines, para medios audiovisuales y digitales, y sobre las Acciones Multimedia que promueve la Comisión Europea.",
+   "title_full": "DIFUSIÓN MEDIÁTICA DE ASUNTOS DE LA UE. La UE ha dado información sobre las ayudas para estos fines, para medios audiovisuales y digitales, y sobre las Acciones Multimedia que promueve la Comisión Europea.",
+   "title_eu": "EBRIKO GAIAK KOMUNIKABIDEETAN ZABALTZEA. EBk helburu horietarako laguntzei buruzko informazioa eman du, ikus-entzunezko eta euskarri…",
+   "eu_auto": true,
+   "org_eu": "Enpresa eta Industria (ENTR)",
+   "slug": "difusion-mediatica-de-asuntos-de-la-ue-la-ue-ha-dado-informa-37707d"
+  },
+  {
    "title": "EDIP, Programa de la Industria Europea de la Defensa. Primeras aprobaciones de EDPCI o Proyectos Europeos de Defensa de Interés Común, de…",
    "org": "Unión Europea",
    "area": "Empresa y emprendimiento",
@@ -813,6 +845,22 @@
    "eu_auto": true,
    "org_eu": "Itsas Gaietarako eta Arrantzarako Saila (MARE)",
    "slug": "pesca-el-fempa-fondo-europeo-maritimo-de-pesca-y-de-acuicult-97edc3"
+  },
+  {
+   "title": "PESCA. FEMPA, Fondo Europeo Marítimo de Pesca y Acuicultura, es fuente de financiación para apoyo a la pesca sostenible, acuicultura y…",
+   "org": "Agricultura y Desarrollo Rural (AGRI)",
+   "area": "Agro y pesca",
+   "dificultad": "compleja",
+   "perfil": "Empresas",
+   "start": "2026-12-02",
+   "end": "2026-12-31",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/eiaafgazteaketaantxoa/web01-s1leheki/es/",
+   "resumen": "PESCA. FEMPA, Fondo Europeo Marítimo de Pesca y Acuicultura, es fuente de financiación para apoyo a la pesca sostenible, acuicultura y economía azul, como en el caso de una línea de apoyo a campañas promocionales de fomento del consumo de productos pesqueros y divulgación del patrimonio pesquero, impulsada por el Gobierno Vasco y otras entidades de Euskadi",
+   "title_full": "PESCA. FEMPA, Fondo Europeo Marítimo de Pesca y Acuicultura, es fuente de financiación para apoyo a la pesca sostenible, acuicultura y economía azul, como en el caso de una línea de apoyo a campañas promocionales de fomento del consumo de productos pesqueros y divulgación del patrimonio pesquero, impulsada por el Gobierno Vasco y otras entidades de Euskadi",
+   "title_eu": "ARRANTZA. FEMPA, Itsas Arrantzarako eta Akuikulturarako Europako Funtsa, arrantza jasangarria, akuikultura eta…",
+   "eu_auto": true,
+   "org_eu": "Nekazaritza eta Landa Garapena (AGRI)",
+   "slug": "pesca-fempa-fondo-europeo-maritimo-de-pesca-y-acuicultura-es-2f1378"
   },
   {
    "title": "EDUCACION. ERASMUS PLUS 2027. Las convocatorias abarcan formación, actividades de juventud y deporte, movilidad transestatal, voluntariado…",
@@ -1124,6 +1172,22 @@
    "slug": "ciencia-e-i-d-i-la-comision-refuerza-con-mas-de-210-millones-baa0e7"
   },
   {
+   "title": "I+D+I y CIENCIA. MSCA. Acciones Marie S.-Curie. La UE ha dado información sobre las becas de esta línea de financiación para doctorados y…",
+   "org": "Investigación e Innovación (RTD)",
+   "area": "Familias y educación",
+   "dificultad": "compleja",
+   "perfil": "Todos",
+   "start": "2026-12-02",
+   "end": "2026-12-31",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/mscachooseeurope26/web01-s1leheki/es/",
+   "resumen": "I+D+I y CIENCIA. MSCA. Acciones Marie S.-Curie. La UE ha dado información sobre las becas de esta línea de financiación para doctorados y ha destacado la vinculación con la estrategia Elegir Europa para atraer talento científico a la UE.",
+   "title_full": "I+D+I y CIENCIA. MSCA. Acciones Marie S.-Curie. La UE ha dado información sobre las becas de esta línea de financiación para doctorados y ha destacado la vinculación con la estrategia Elegir Europa para atraer talento científico a la UE.",
+   "title_eu": "I+G+B eta ZIENTZIA. MSCA. Marie S.-Curie ekintzak. EBk informazioa eman du finantzaketa-ildo honetako doktoregoentzako eta…",
+   "eu_auto": true,
+   "org_eu": "Ikerketa eta Berrikuntza (I+G)",
+   "slug": "i-d-i-y-ciencia-msca-acciones-marie-s-curie-la-ue-ha-dado-in-f82769"
+  },
+  {
    "title": "MSCA. BECAS Posdoctorales de las Acciones Marie Sk?odowska-Curie. La edición de 2026 tiene 21.627 investigadores solicitantes que optan a…",
    "org": "Unión Europea",
    "area": "Familias y educación",
@@ -1218,6 +1282,22 @@
    "slug": "resourceeu-apoya-proyectos-sobre-materias-primas-criticas-de-e74b2e"
   },
   {
+   "title": "STEP SCALE UP Call. La UE planteará esta convocatoria vinculando la Plataforma de Tecnologías Estratégicas (STEP) con su política de apoyo…",
+   "org": "Investigación e Innovación (RTD)",
+   "area": "Investigación e innovación",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2026-12-02",
+   "end": "2026-12-31",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/stepscaleupdeialdia/web01-s1leheki/es/",
+   "resumen": "STEP SCALE UP Call. La UE planteará esta convocatoria vinculando la Plataforma de Tecnologías Estratégicas (STEP) con su política de apoyo a empresas emergentes de alta escalabilidad (Scaleups).",
+   "title_full": "STEP SCALE UP Call. La UE planteará esta convocatoria vinculando la Plataforma de Tecnologías Estratégicas (STEP) con su política de apoyo a empresas emergentes de alta escalabilidad (Scaleups).",
+   "title_eu": "STEP SCALE UP Deialdia. EBk deialdi hau proposatuko du Teknologia Estrategikoen Plataforma (STEP) bere laguntza-politikarekin lotuz.…",
+   "eu_auto": true,
+   "org_eu": "Ikerketa eta Berrikuntza (I+G)",
+   "slug": "step-scale-up-call-la-ue-planteara-esta-convocatoria-vincula-90056f"
+  },
+  {
    "title": "T-MED Plataforma de Inversión es un nuevo instrumento de la UE para la transición energética en la ribera sur mediterránea, con…",
    "org": "Servicio de Instrumentos de Política Exterior (FPI)",
    "area": "Vivienda y energía",
@@ -1310,6 +1390,22 @@
    "eu_auto": true,
    "org_eu": "Emakunde - Emakumearen Euskal Erakundea",
    "slug": "prevencion-comportamientos-violentos-subvenciones-a-organiza-def18c"
+  },
+  {
+   "title": "INCLUSIÓN Y DIVERSIDAD: Premios de Capitalidad de la Comisión Europea para ciudades. Convocatoria abierta hasta el 26.02.27. Se reconocen…",
+   "org": "Empleo, Asuntos Sociales e Inclusión (EMPL)",
+   "area": "Otras",
+   "dificultad": "facil",
+   "perfil": "Todos",
+   "start": "2026-12-02",
+   "end": "2027-02-26",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/barnerakuntzahiriburuak26/web01-s1leheki/es/",
+   "resumen": "INCLUSIÓN Y DIVERSIDAD: Premios de Capitalidad de la Comisión Europea para ciudades. Convocatoria abierta hasta el 26.02.27. Se reconocen las políticas locales en favor de estos principios, de la igualdad y contra la discriminación, con 3 premios en cada una de las 2 categorías, de menos y de más de 50.000 habitantes. y otros 3 premios novedosos por políticas contra la xenofobia, para cualquier tamaño de ciudades.",
+   "title_full": "INCLUSIÓN Y DIVERSIDAD: Premios de Capitalidad de la Comisión Europea para ciudades. Convocatoria abierta hasta el 26.02.27. Se reconocen las políticas locales en favor de estos principios, de la igualdad y contra la discriminación, con 3 premios en cada una de las 2 categorías, de menos y de más de 50.000 habitantes. y otros 3 premios novedosos por políticas contra la xenofobia, para cualquier tamaño de ciudades.",
+   "title_eu": "INKLUSIOA ETA ANIZTASUNA: Europako Batzordearen Hiriburutza Sariak hirientzat. Deialdia 2027ko otsailaren 26ra arte zabalik dago. Aintzat…",
+   "eu_auto": true,
+   "org_eu": "Enplegua, Gizarte Gaiak eta Inklusioa (ENPL)",
+   "slug": "inclusion-y-diversidad-premios-de-capitalidad-de-la-comision-a92562"
   },
   {
    "title": "EVE - Programa de ayudas a actuaciones en eficiencia energética en la industria.",
