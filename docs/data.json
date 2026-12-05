@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:58:18+00:00",
+ "updated": "2026-12-05T05:56:18+00:00",
  "source": "Open Data Euskadi (CC BY 4.0)",
  "items": [
   {
@@ -645,6 +645,22 @@
    "slug": "bono-social-termico-2025-d0489a"
   },
   {
+   "title": "CHOOSE EUROPE. I+D+I. El programa Elegir Europa busca atraer o retener talento investigador. Su apartado para ciencia tendrá ayudas a…",
+   "org": "Investigación e Innovación (RTD)",
+   "area": "Investigación e innovación",
+   "dificultad": "compleja",
+   "perfil": "Entidades",
+   "start": "2026-12-03",
+   "end": "2026-12-31",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/chooseeurope26deialdiak/web01-s1leheki/es/",
+   "resumen": "CHOOSE EUROPE. I+D+I. El programa Elegir Europa busca atraer o retener talento investigador. Su apartado para ciencia tendrá ayudas a través del ERC, Consejo Europeo de Investigación, incluido el nuevo tipo ERC Plus. También con las Acciones Marie.S.Curie (MSCA) para doctorados, ERA Chairs (del Espacio Europeo de Investigación ERA, financiado por el Programa Horizon). Financiarán decenas de iniciativas, programas e infraestructuras. Otras fórmulas de ayuda son las de Elige Europa para el Estudio y para las empresas emergentes o de alta escalabilidad, y las Becas de Iniciación del ERC.",
+   "title_full": "CHOOSE EUROPE. I+D+I. El programa Elegir Europa busca atraer o retener talento investigador. Su apartado para ciencia tendrá ayudas a través del ERC, Consejo Europeo de Investigación, incluido el nuevo tipo ERC Plus. También con las Acciones Marie.S.Curie (MSCA) para doctorados, ERA Chairs (del Espacio Europeo de Investigación ERA, financiado por el Programa Horizon). Financiarán decenas de iniciativas, programas e infraestructuras. Otras fórmulas de ayuda son las de Elige Europa para el Estudio y para las empresas emergentes o de alta escalabilidad, y las Becas de Iniciación del ERC.",
+   "title_eu": "CHOOSE EUROPE. I+G+B. Aukeratu Europa programak ikertzaile talentua erakartzea edo mantentzea du helburu. Zientziarako atalak laguntzak…",
+   "eu_auto": true,
+   "org_eu": "Ikerketa eta Berrikuntza (I+G)",
+   "slug": "choose-europe-i-d-i-el-programa-elegir-europa-busca-atraer-o-5b3b5e"
+  },
+  {
    "title": "Fomento al alquiler. Ayudas a la promoción de viviendas colaborativas tanto de protección pública como de viviendas libres. Programa…",
    "org": "Vivienda y Agenda Urbana",
    "area": "Vivienda y energía",
@@ -926,6 +942,22 @@
    "title_eu": "EEE - Industria eta hirugarren sektoreko ETEetan energia-auditoria integralak egiteko laguntza-programa.",
    "eu_auto": true,
    "slug": "eve-programa-de-ayudas-a-la-realizacion-de-auditorias-energe-34ae48"
+  },
+  {
+   "title": "GLOBAL GATEWAY. ESIM. INFRAESTRUCTURAS E INVERSIÓN: El programa de inversión en desarrollo exterior de la UE cuenta con el ESIM, su…",
+   "org": "Energía (ENER)",
+   "area": "Vivienda y energía",
+   "dificultad": "compleja",
+   "perfil": "Todos",
+   "start": "2026-12-03",
+   "end": "2026-12-31",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/gatewayesimdeialdiaz/web01-s1leheki/es/",
+   "resumen": "GLOBAL GATEWAY. ESIM. INFRAESTRUCTURAS E INVERSIÓN: El programa de inversión en desarrollo exterior de la UE cuenta con el ESIM, su Mecanismo de Inversión en Etapas Tempranas, de carácter piloto o en pruebas, para incorporar inversión privada, para decenas de proyectos de transporte, energía, urbanismo o inteligencia artificial, en países en desarrollo, y augura nuevas subvenciones.",
+   "title_full": "GLOBAL GATEWAY. ESIM. INFRAESTRUCTURAS E INVERSIÓN: El programa de inversión en desarrollo exterior de la UE cuenta con el ESIM, su Mecanismo de Inversión en Etapas Tempranas, de carácter piloto o en pruebas, para incorporar inversión privada, para decenas de proyectos de transporte, energía, urbanismo o inteligencia artificial, en países en desarrollo, y augura nuevas subvenciones.",
+   "title_eu": "GLOBAL GATEWAY. ESIM. AZPIEGITURAK ETA INBERTSIOA: EBko kanpo-garapenerako inbertsio-programak ESIM du, bere…",
+   "eu_auto": true,
+   "org_eu": "Energia (ENER)",
+   "slug": "global-gateway-esim-infraestructuras-e-inversion-el-programa-e4fb3c"
   },
   {
    "title": "Comunicación previa - Handitu Egurra 2026",
@@ -1314,6 +1346,48 @@
    "eu_auto": true,
    "org_eu": "Ongizatea, Gazteria eta Demografia Erronka",
    "slug": "ayudas-economicas-a-las-mujeres-victimas-de-la-violencia-de-96d7a5"
+  },
+  {
+   "title": "Selección de un lector o Lectora de lengua y cultura vasca: Universidad de Cork (2027)",
+   "org": "Cultura y Política Lingüística",
+   "area": "Cultura",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2026-12-03",
+   "end": "2027-01-04",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2027/seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-cork-2027/web01-ejeduki/es/",
+   "title_eu": "Euskal hizkuntza eta kulturako irakasle bat hautatzea: Corkeko Unibertsitatea (2027)",
+   "eu_auto": true,
+   "org_eu": "Kultura eta Hizkuntza Politika",
+   "slug": "seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-u-865226"
+  },
+  {
+   "title": "Selección de un lector o Lectora de lengua y cultura vasca: Universidad de Constanza y Universidad de Zürich (2027)",
+   "org": "Instituto Vasco Etxepare",
+   "area": "Cultura",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2026-12-03",
+   "end": "2027-01-04",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2027/seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-de-constanza-y-universidad-de-zurich-2027/web01-ejeduki/es/",
+   "title_eu": "Euskal hizkuntza eta kulturako irakasle edo irakasle baten hautaketa: Konstanzako Unibertsitatea eta Zürich Unibertsitatea (2027)",
+   "eu_auto": true,
+   "org_eu": "Etxepare Euskal Institutua",
+   "slug": "seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-u-8ba674"
+  },
+  {
+   "title": "Selección de un lector o Lectora de lengua y cultura vasca: Universidad State University de Tiblisi - TSU (2027)",
+   "org": "Cultura y Política Lingüística",
+   "area": "Cultura",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2026-12-03",
+   "end": "2027-01-04",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2027/seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-universidad-state-university-tsu-de-tiblisi-2027/web01-ejeduki/es/",
+   "title_eu": "Euskal hizkuntza eta kulturako irakasle bat hautatzea: Tiblisiko Estatu Unibertsitatea - TSU (2027)",
+   "eu_auto": true,
+   "org_eu": "Kultura eta Hizkuntza Politika",
+   "slug": "seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-u-b251e3"
   },
   {
    "title": "POLÍTICA DE COHESIÓN Y SU DIFUSIÓN: la UE lanza una convocatoria de ayudas para la comunicación MEDIÁTICA, incluyendo como beneficiarios…",
