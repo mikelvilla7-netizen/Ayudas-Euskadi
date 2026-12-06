@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:56:18+00:00",
+ "updated": "2026-12-06T14:16:07+00:00",
  "source": "Open Data Euskadi (CC BY 4.0)",
  "items": [
   {
@@ -1388,6 +1388,22 @@
    "eu_auto": true,
    "org_eu": "Kultura eta Hizkuntza Politika",
    "slug": "seleccion-de-un-lector-o-lectora-de-lengua-y-cultura-vasca-u-b251e3"
+  },
+  {
+   "title": "JÓVENES EMBAJADORES CULTURALES. La Comisión Europea lanza una convocatoria para la creación de la Youth Cultural Ambassadors Network, en el…",
+   "org": "Educación y Cultura (EAC)",
+   "area": "Cultura",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2026-12-04",
+   "end": "2027-01-04",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/youthculturalambassadorsn/web01-s1leheki/es/",
+   "resumen": "JÓVENES EMBAJADORES CULTURALES. La Comisión Europea lanza una convocatoria para la creación de la Youth Cultural Ambassadors Network, en el marco de la nueva estrategia o Brújula para la cultura, Culture Compass, para reforzar la participación de jóvenes de 18 a 29 años en el diseño y desarrollo de políticas culturales europeas, incorporando sus perspectivas y propuestas, contribuir al diálogo con la Comisión, facilitar intercambio de experiencias y buenas prácticas. La duración será de 3 años y el plazo para presentar candidaturas termina el 04.01.2027.",
+   "title_full": "JÓVENES EMBAJADORES CULTURALES. La Comisión Europea lanza una convocatoria para la creación de la Youth Cultural Ambassadors Network, en el marco de la nueva estrategia o Brújula para la cultura, Culture Compass, para reforzar la participación de jóvenes de 18 a 29 años en el diseño y desarrollo de políticas culturales europeas, incorporando sus perspectivas y propuestas, contribuir al diálogo con la Comisión, facilitar intercambio de experiencias y buenas prácticas. La duración será de 3 años y el plazo para presentar candidaturas termina el 04.01.2027.",
+   "title_eu": "KULTURA-ENBAJADORE GAZTEAK. Europako Batzordeak Youth Cultural Ambassadors Network sarea sortzeko deialdia egin du,…",
+   "eu_auto": true,
+   "org_eu": "Hezkuntza eta Kultura (EAC)",
+   "slug": "jovenes-embajadores-culturales-la-comision-europea-lanza-una-b3aa86"
   },
   {
    "title": "POLÍTICA DE COHESIÓN Y SU DIFUSIÓN: la UE lanza una convocatoria de ayudas para la comunicación MEDIÁTICA, incluyendo como beneficiarios…",
