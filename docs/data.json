@@ -1,36 +1,7 @@
 {
- "updated": "2026-12-07T16:46:52+00:00",
+ "updated": "2026-12-08T16:27:34+00:00",
  "source": "Open Data Euskadi (CC BY 4.0)",
  "items": [
-  {
-   "title": "Subvenciones para proyectos editoriales y audiovisuales en el ámbito de la Diáspora Vasca 2026",
-   "org": "Lehendakaritza",
-   "area": "Cultura",
-   "dificultad": "media",
-   "perfil": "Todos",
-   "start": "2026-11-06",
-   "end": "2026-12-07",
-   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/subvenciones_para_proyectos_editoriales_y_audiovisuales_en_el_ambito_de_la_diaspora-vasca-2026/web01-s1leheki/es/",
-   "title_eu": "2026ko diru-laguntzak argitalpen eta ikus-entzunezko proiektuetarako, EEEren esparruan",
-   "eu_auto": true,
-   "slug": "subvenciones-para-proyectos-editoriales-y-audiovisuales-en-e-3ddfa4"
-  },
-  {
-   "title": "Programa IKERTALENT 2026 - Ayudas de formación a personal investigador y personal tecnólogo en el ámbito científico-tecnológico y…",
-   "org": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-   "area": "Empleo y formación",
-   "dificultad": "media",
-   "perfil": "Entidades",
-   "start": "2026-11-07",
-   "end": "2026-12-07",
-   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/programa-ikertalent/web01-a2nekber/es/",
-   "resumen": "Programa IKERTALENT 2026 - Ayudas de formación a personal investigador y personal tecnólogo en el ámbito científico-tecnológico y empresarial del sector agrario, pesquero y alimentario",
-   "title_full": "Programa IKERTALENT 2026 - Ayudas de formación a personal investigador y personal tecnólogo en el ámbito científico-tecnológico y empresarial del sector agrario, pesquero y alimentario",
-   "title_eu": "IKERTALENT 2026 Programa - Zientzia eta teknologia arloko ikerketa eta teknologiako langileentzako prestakuntza bekak…",
-   "eu_auto": true,
-   "org_eu": "Elikadura, Landa Garapena, Nekazaritza eta Arrantza",
-   "slug": "programa-ikertalent-2026-ayudas-de-formacion-a-personal-inve-6253f9"
-  },
   {
    "title": "Programa ONEKIN 2026 - Ayudas destinadas a apoyar procesos de maduración de ideas y de definición de proyectos de digitalización…",
    "org": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
