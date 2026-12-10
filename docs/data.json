@@ -1,23 +1,7 @@
 {
- "updated": "2026-12-09T18:45:46+00:00",
+ "updated": "2026-12-10T20:42:50+00:00",
  "source": "Open Data Euskadi (CC BY 4.0)",
  "items": [
-  {
-   "title": "Programa ONEKIN 2026 - Ayudas destinadas a apoyar procesos de maduración de ideas y de definición de proyectos de digitalización…",
-   "org": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
-   "area": "Vivienda y energía",
-   "dificultad": "media",
-   "perfil": "Empresas",
-   "start": "2026-11-10",
-   "end": "2026-12-09",
-   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/programa-onekin/web01-a2nekaza/es/",
-   "resumen": "Programa ONEKIN 2026 - Ayudas destinadas a apoyar procesos de maduración de ideas y de definición de proyectos de digitalización, innovación y emprendimiento en las cadenas de valor de la alimentación y de la madera",
-   "title_full": "Programa ONEKIN 2026 - Ayudas destinadas a apoyar procesos de maduración de ideas y de definición de proyectos de digitalización, innovación y emprendimiento en las cadenas de valor de la alimentación y de la madera",
-   "title_eu": "ONEKIN 2026 Programa - Ideien heltzea eta digitalizazio proiektuen definizioa laguntzeko diru-laguntzak…",
-   "eu_auto": true,
-   "org_eu": "Elikadura, Landa Garapena, Nekazaritza eta Arrantza",
-   "slug": "programa-onekin-2026-ayudas-destinadas-a-apoyar-procesos-de-87d6f1"
-  },
   {
    "title": "Subvenciones para desarrollar programas de Formación Profesional Dual en Régimen Intensivo en centros privados concertados de la CAPV que…",
    "org": "Educación",
@@ -33,38 +17,6 @@
    "eu_auto": true,
    "org_eu": "Hezkuntza",
    "slug": "subvenciones-para-desarrollar-programas-de-formacion-profesi-bc63ff"
-  },
-  {
-   "title": "Ayudas destinadas a facilitar la adherencia a los tratamientos médicos prescritos por personal del sistema sanitario de Euskadi que estén…",
-   "org": "Salud",
-   "area": "Salud y bienestar",
-   "dificultad": "facil",
-   "perfil": "Particulares",
-   "start": "2026-05-19",
-   "end": "2026-12-10",
-   "url": "https://www.euskadi.eus/servicios/0336325/web01-ejeduki/es/",
-   "resumen": "Ayudas destinadas a facilitar la adherencia a los tratamientos médicos prescritos por personal del sistema sanitario de Euskadi que estén sujetos a financiación pública - tramitación ordinaria 2026",
-   "title_full": "Ayudas destinadas a facilitar la adherencia a los tratamientos médicos prescritos por personal del sistema sanitario de Euskadi que estén sujetos a financiación pública - tramitación ordinaria 2026",
-   "title_eu": "EAEko osasun-langileek agindutako tratamendu medikoak betetzea errazteko laguntzak.…",
-   "eu_auto": true,
-   "org_eu": "Osasuna",
-   "slug": "ayudas-destinadas-a-facilitar-la-adherencia-a-los-tratamient-9e01d5"
-  },
-  {
-   "title": "Ayudas destinadas a facilitar la adherencia a los tratamientos médicos prescritos por personal del sistema sanitario de Euskadi que estén…",
-   "org": "Salud",
-   "area": "Salud y bienestar",
-   "dificultad": "facil",
-   "perfil": "Particulares",
-   "start": "2026-05-19",
-   "end": "2026-12-10",
-   "url": "https://www.euskadi.eus/servicios/0336326/web01-ejeduki/es/",
-   "resumen": "Ayudas destinadas a facilitar la adherencia a los tratamientos médicos prescritos por personal del sistema sanitario de Euskadi que estén sujetos a financiación pública - tramitación simplificada 2026",
-   "title_full": "Ayudas destinadas a facilitar la adherencia a los tratamientos médicos prescritos por personal del sistema sanitario de Euskadi que estén sujetos a financiación pública - tramitación simplificada 2026",
-   "title_eu": "EAEko osasun-langileek agindutako tratamendu medikoak betetzea errazteko laguntzak.…",
-   "eu_auto": true,
-   "org_eu": "Osasuna",
-   "slug": "ayudas-destinadas-a-facilitar-la-adherencia-a-los-tratamient-83fe18"
   },
   {
    "title": "Ayudas a los proyectos de I+D con participación vasca seleccionados en la convocatoria internacional competitiva Call for transnational…",
@@ -148,11 +100,11 @@
    "perfil": "Todos",
    "start": "2026-12-01",
    "end": "2026-12-18",
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/ceesa-2027/weblan00-content/es/",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/ceesa-2027/weblan01-content/es/",
    "title_eu": "Desgaitasuna duten pertsonen lanpostuak enplegu-zentro berezietan mantentzeko laguntzak 2027",
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "ayudas-al-mantenimiento-de-puestos-de-trabajo-de-personas-co-5ed72c"
+   "slug": "ayudas-al-mantenimiento-de-puestos-de-trabajo-de-personas-co-622945"
   },
   {
    "title": "Procedimiento para el reconocimiento de las ayudas correspondientes al programa FSE+2021-2027 de Asistencia Material Básica correspondiente…",
@@ -547,11 +499,11 @@
    "perfil": "Todos",
    "start": "2026-01-01",
    "end": "2026-12-31",
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/concm-2026/weblan00-content/es/",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/concm-2026/weblan01-content/es/",
    "title_eu": "2026an lan-bizitza orekatzeko enplegu-pizgarriak",
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "ayudas-a-la-contratacion-para-la-conciliacion-2026-90759e"
+   "slug": "ayudas-a-la-contratacion-para-la-conciliacion-2026-36c2e9"
   },
   {
    "title": "EVE - Programa de ayudas a la realización de estudios y auditorías para la mejora de la sostenibilidad energética de la administración…",
@@ -701,7 +653,7 @@
    "perfil": "Empresas",
    "start": "2026-01-01",
    "end": "2026-12-31",
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/discp-2026/weblan00-content/es/",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/discp-2026/weblan01-content/es/",
    "resumen": "Ayudas a empresas que contratan de forma indefinida a personas con discapacidad en el mercado ordinario, además de ayudas para adaptar el puesto de trabajo.",
    "resumen_eu": "Merkatu arruntean behin betiko kontratatzen dituzten enpresentzako laguntzak, baita lanpostua egokitzeko laguntzak ere.",
    "importe": "Según colectivo y jornada (+10% si es mujer)",
@@ -723,7 +675,7 @@
    "title_eu": "Desgaitasuna duten pertsonen enplegua sustatzeko laguntza ohiko lan-merkatuan 2026an",
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "ayudas-al-fomento-del-empleo-de-personas-con-discapacidad-en-0a48e2"
+   "slug": "ayudas-al-fomento-del-empleo-de-personas-con-discapacidad-en-8ec587"
   },
   {
    "title": "DIFUSIÓN MEDIÁTICA DE ASUNTOS DE LA UE. La UE ha dado información sobre las ayudas para estos fines, para medios audiovisuales y digitales…",
@@ -968,11 +920,11 @@
    "perfil": "Empresas",
    "start": "2026-01-01",
    "end": "2026-12-31",
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/hezibi-centros-de-formacion/weblan00-content/es/",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/hezibi-centros-de-formacion/weblan01-content/es/",
    "title_eu": "HEZIBI-Prestakuntza Zentroak 2026. Gazteentzako prestakuntza eta lana txandakatzeko HEZIBI programa.",
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "hezibi-centros-de-formacion-2026-programa-hezibi-de-formacio-fcfc28"
+   "slug": "hezibi-centros-de-formacion-2026-programa-hezibi-de-formacio-f7b48b"
   },
   {
    "title": "HEZIBI-Empresas 2026. Programa HEZIBI de formación y trabajo en alternancia para jóvenes",
@@ -982,7 +934,7 @@
    "perfil": "Empresas",
    "start": "2026-01-01",
    "end": "2026-12-31",
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/hezibi-empresa/weblan00-content/es/",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/hezibi-empresa/weblan01-content/es/",
    "resumen": "Ayuda a empresas que contratan a jóvenes con un contrato de formación en alternancia (FP dual).",
    "resumen_eu": "Prestakuntza txandakatuko kontratuarekin gazteak kontratatzen dituzten enpresentzako laguntza (LH duala).",
    "importe": "En 2025: 2.000 € por contrato",
@@ -1002,7 +954,7 @@
    "title_eu": "HEZIBI-Enpresak 2026. HEZIBI programa gazteentzako prestakuntza eta lan-ikasketa programetarako",
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "hezibi-empresas-2026-programa-hezibi-de-formacion-y-trabajo-f1c86a"
+   "slug": "hezibi-empresas-2026-programa-hezibi-de-formacion-y-trabajo-7c7d82"
   },
   {
    "title": "Horizon Europe. EIC, Consejo Europeo de Innovación, crea herramientas como el Fondo EIC STEP Scaleup, y anuncia mejoras en sus líneas de…",
@@ -1377,6 +1329,20 @@
    "slug": "jovenes-embajadores-culturales-la-comision-europea-lanza-una-b3aa86"
   },
   {
+   "title": "Comunicación previa - Ayudas a las asociaciones ganaderas de razas puras de la Comunidad Autónoma del País Vasco 2027",
+   "org": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+   "area": "Agro y pesca",
+   "dificultad": "media",
+   "perfil": "Empresas",
+   "start": "2026-12-09",
+   "end": "2027-01-11",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/razas-puras-2027/web01-a2nekaza/es/",
+   "title_eu": "Aldez aurretiko jakinarazpena - Euskal Autonomia Erkidegoko arraza hutseko abeltzaintza elkarteei laguntzak 2027",
+   "eu_auto": true,
+   "org_eu": "Elikadura, Landa Garapena, Nekazaritza eta Arrantza",
+   "slug": "comunicacion-previa-ayudas-a-las-asociaciones-ganaderas-de-r-416f41"
+  },
+  {
    "title": "POLÍTICA DE COHESIÓN Y SU DIFUSIÓN: la UE lanza una convocatoria de ayudas para la comunicación MEDIÁTICA, incluyendo como beneficiarios…",
    "org": "Política Regional (REGIO)",
    "area": "Familias y educación",
@@ -1462,13 +1428,13 @@
    "perfil": "Todos",
    "start": "2026-06-05",
    "end": "2027-09-30",
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/morrokotudak-c/weblan00-content/es/",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/morrokotudak-c/weblan01-content/es/",
    "resumen": "Convocatoria de las ayudas para financiar la formación y contratación de mujeres y hombres desempleados en ámbitos masculinizados y feminizados (morrokotudak), en el ámbito de la comunidad autónoma de euskadi para el ejercicio 2026. (financiación para los contratos de trabajo realizados).",
    "title_full": "Convocatoria de las ayudas para financiar la formación y contratación de mujeres y hombres desempleados en ámbitos masculinizados y feminizados (morrokotudak), en el ámbito de la comunidad autónoma de euskadi para el ejercicio 2026. (financiación para los contratos de trabajo realizados).",
    "title_eu": "Gizonezkoek gehiengoa duten arloetan langabezian dauden emakume eta gizonen prestakuntza eta kontratazioa finantzatzeko diru-laguntzen…",
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "convocatoria-de-las-ayudas-para-financiar-la-formacion-y-con-630490"
+   "slug": "convocatoria-de-las-ayudas-para-financiar-la-formacion-y-con-c4c8bd"
   },
   {
    "title": "Convocatoria de las ayudas para el desarrollo de proyectos integrales de empleo, formación e inserción laboral, orientados a la inserción…",
@@ -1478,13 +1444,13 @@
    "perfil": "Todos",
    "start": "2026-10-29",
    "end": "2027-10-30",
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/pi2026-c/weblan00-content/es/",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/pi2026-c/weblan01-content/es/",
    "resumen": "Convocatoria de las ayudas para el desarrollo de proyectos integrales de empleo, formación e inserción laboral, orientados a la inserción laboral y a la cobertura de necesidades del mercado de trabajo, con incorporación de actuaciones vinculadas a procesos de regularización administrativa en el ámbito de la Comunidad Autónoma de Euskadi para los ejercicios 2026 y 2027 - Línea 3: Subvención de contratos.",
    "title_full": "Convocatoria de las ayudas para el desarrollo de proyectos integrales de empleo, formación e inserción laboral, orientados a la inserción laboral y a la cobertura de necesidades del mercado de trabajo, con incorporación de actuaciones vinculadas a procesos de regularización administrativa en el ámbito de la Comunidad Autónoma de Euskadi para los ejercicios 2026 y 2027 - Línea 3: Subvención de contratos.",
    "title_eu": "Enplegurako, prestakuntzarako eta laneratzeko proiektu integralak garatzeko diru-laguntzen deialdia, integrazioa helburu dutenak.…",
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "convocatoria-de-las-ayudas-para-el-desarrollo-de-proyectos-i-b83a30"
+   "slug": "convocatoria-de-las-ayudas-para-el-desarrollo-de-proyectos-i-3dbe80"
   },
   {
    "title": "EGUZKI HOTZ - Programa de ayudas a la generación eléctrica para autoconsumo y la electrificación de los consumos térmicos mediante energías…",
@@ -1590,11 +1556,11 @@
    "perfil": "Todos",
    "start": "2020-06-15",
    "end": "2030-12-31",
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2022/ingreso-minimo-vital-imv/weblan00-content/es/",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2022/ingreso-minimo-vital-imv/weblan01-content/es/",
    "title_eu": "Gutxieneko Bizitzeko Diru-sarrerak - IMV",
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "ingreso-minimo-vital-imv-944d3e"
+   "slug": "ingreso-minimo-vital-imv-4f6f9e"
   },
   {
    "title": "Justificación mensual de la subvención al mantenimiento de los puestos de trabajo de personas con discapacidad en centros especiales de…",
@@ -1604,13 +1570,13 @@
    "perfil": "Todos",
    "start": "2023-01-01",
    "end": "2030-12-31",
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2023/cee-2023/weblan00-content/es/",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2023/cee-2023/weblan01-content/es/",
    "resumen": "Justificación mensual de la subvención al mantenimiento de los puestos de trabajo de personas con discapacidad en centros especiales de empleo",
    "title_full": "Justificación mensual de la subvención al mantenimiento de los puestos de trabajo de personas con discapacidad en centros especiales de empleo",
    "title_eu": "Zentro berezietan desgaitasuna duten pertsonen lanpostuak mantentzeko diru-laguntzaren hileko justifikazioa…",
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "justificacion-mensual-de-la-subvencion-al-mantenimiento-de-l-948d3a"
+   "slug": "justificacion-mensual-de-la-subvencion-al-mantenimiento-de-l-47e7e0"
   },
   {
    "title": "Ayudas y préstamos cualificados para OBRAS COMUNITARIAS (LÍNEA 2) en el marco del programa de medidas financieras para actuaciones…",
@@ -1686,11 +1652,11 @@
    "perfil": "Todos",
    "start": "2015-01-01",
    "end": "2030-12-31",
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2016/renta-de-garantia-de-ingresos-rgi/weblan00-content/es/",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2016/renta-de-garantia-de-ingresos-rgi/weblan01-content/es/",
    "title_eu": "Diru-sarrerak Bermatzeko Laguntza - RGI",
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "renta-de-garantia-de-ingresos-rgi-9d666e"
+   "slug": "renta-de-garantia-de-ingresos-rgi-e03df6"
   },
   {
    "title": "Programa de ayudas Alokaplus",
@@ -1790,13 +1756,13 @@
    "perfil": "Todos",
    "start": "2026-01-01",
    "end": null,
-   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/cuots-2026/weblan00-content/es/",
+   "url": "https://www.lanbide.euskadi.eus/ayuda_subvencion/2026/cuots-2026/weblan01-content/es/",
    "resumen": "Subvenciones consistentes en el abono de cuotas a la Seguridad Social a las personas perceptoras de la prestación por desempleo en su modalidad de pago único 2026",
    "title_full": "Subvenciones consistentes en el abono de cuotas a la Seguridad Social a las personas perceptoras de la prestación por desempleo en su modalidad de pago único 2026",
    "title_eu": "Gizarte Segurantzako kotizazioak ordaintzean datzaten diru-laguntzak, langabezia-prestazioak jasotzen dituztenei.…",
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
-   "slug": "subvenciones-consistentes-en-el-abono-de-cuotas-a-la-segurid-6c1daa"
+   "slug": "subvenciones-consistentes-en-el-abono-de-cuotas-a-la-segurid-44ed9b"
   },
   {
    "title": "Modificación de las Ordenes de ayudas consistentes en anticipos reintegrables destinadas a impulsar la creación y desarrollo de PYMES de…",
