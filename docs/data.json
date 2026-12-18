@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:31:00+00:00",
+ "updated": "2026-12-18T11:02:53+00:00",
  "source": "Open Data Euskadi (CC BY 4.0)",
  "items": [
   {
@@ -1361,6 +1361,22 @@
    "slug": "isv-inversion-2027-ayudas-a-inversiones-materiales-e-inmater-217619"
   },
   {
+   "title": "(ASOCIACIONISMO Y PARTICIPACIÓN) Subvenciones, durante el ejercicio 2027, a asociaciones y otras entidades sin ánimo de lucro cuyo único…",
+   "org": "Emakunde - Instituto Vasco de la Mujer",
+   "area": "Otras",
+   "dificultad": "media",
+   "perfil": "Entidades",
+   "start": "2026-12-18",
+   "end": "2027-02-02",
+   "url": "https://www.emakunde.euskadi.eus/ayuda_subvencion/2026/elk-2027/webema01-contentemakunde/es/",
+   "resumen": "(ASOCIACIONISMO Y PARTICIPACIÓN) Subvenciones, durante el ejercicio 2027, a asociaciones y otras entidades sin ánimo de lucro cuyo único fin sea la igualdad de mujeres y hombres y a asociaciones de mujeres, tanto para proyectos de fortalecimiento del asociacionismo, así como para proyectos estratégicos para la igualdad de mujeres y hombres.",
+   "title_full": "(ASOCIACIONISMO Y PARTICIPACIÓN) Subvenciones, durante el ejercicio 2027, a asociaciones y otras entidades sin ánimo de lucro cuyo único fin sea la igualdad de mujeres y hombres y a asociaciones de mujeres, tanto para proyectos de fortalecimiento del asociacionismo, así como para proyectos estratégicos para la igualdad de mujeres y hombres.",
+   "title_eu": "(ELKARTEGINTZA ETA PARTE-HARTZEA) 2027an zehar, helburu bakarra…",
+   "eu_auto": true,
+   "org_eu": "Emakunde - Emakumearen Euskal Erakundea",
+   "slug": "asociacionismo-y-participacion-subvenciones-durante-el-ejerc-e87765"
+  },
+  {
    "title": "Subvenciones a las universidades, centros universitarios, centros superiores de enseñanzas artísticas ubicadas en la Comunidad Autónoma del…",
    "org": "Ciencia, Universidades e Innovación",
    "area": "Empresa y emprendimiento",
@@ -1405,6 +1421,20 @@
    "eu_auto": true,
    "org_eu": "EVE - Energiaren Euskal Agentzia",
    "slug": "eve-programa-de-ayudas-a-actuaciones-en-eficiencia-energetic-5bdb5c"
+  },
+  {
+   "title": "Subvenciones para la contratación de servicios de interpretación simultánea (2026-2027)",
+   "org": "Educación",
+   "area": "Familias y educación",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2026-12-18",
+   "end": "2027-07-31",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/tele-itzulpena/web01-s2hhome/es/",
+   "title_eu": "Aldibereko interpretazio-zerbitzuak kontratatzeko diru-laguntzak (2026-2027)",
+   "eu_auto": true,
+   "org_eu": "Hezkuntza",
+   "slug": "subvenciones-para-la-contratacion-de-servicios-de-interpreta-7288f3"
   },
   {
    "title": "Convocatoria de las ayudas para financiar la formación y contratación de mujeres y hombres desempleados en ámbitos masculinizados y…",
