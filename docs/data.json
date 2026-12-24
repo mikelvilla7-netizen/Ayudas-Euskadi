@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-23T12:04:50+00:00",
+ "updated": "2026-12-24T12:14:13+00:00",
  "source": "Open Data Euskadi (CC BY 4.0)",
  "items": [
-  {
-   "title": "Revisión del examen oral de la convocatoria de 2026-2.",
-   "org": "HABE - Instituto de Alfabetización y Reeuskaldunización de Adultos",
-   "area": "Familias y educación",
-   "dificultad": "media",
-   "perfil": "Todos",
-   "start": "2026-12-21",
-   "end": "2026-12-23",
-   "url": "https://www.habe.euskadi.eus/revision-del-examen-oral-de-la-convocatoria-de-2026-2/webhabe00-edukiak/es/",
-   "title_eu": "2026-2 deialdiko ahozko azterketaren berrikuspena.",
-   "eu_auto": true,
-   "org_eu": "HABE - Helduen Alfabetatze eta Euskara Biziberritzeko Institutua",
-   "slug": "revision-del-examen-oral-de-la-convocatoria-de-2026-2-433057"
-  },
   {
    "title": "Ayuda a víctimas del terrorismo 2026",
    "org": "Justicia y Derechos Humanos",
@@ -1267,6 +1253,34 @@
    "slug": "2027-subvencion-para-la-realizacion-de-actividades-en-el-amb-4760a0"
   },
   {
+   "title": "Ayudas extraordinarias para compensar a la flota afectada por la disminución de capturas de verdel en 2026",
+   "org": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
+   "area": "Agro y pesca",
+   "dificultad": "media",
+   "perfil": "Empresas",
+   "start": "2026-12-24",
+   "end": "2027-01-25",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/extraordinarias-verdel/web01-a2arraku/es/",
+   "title_eu": "2026an bertze-harrapaketak gutxitzeak eragindako kalteak konpentsatzeko aparteko laguntzak",
+   "eu_auto": true,
+   "org_eu": "Elikadura, Landa Garapena, Nekazaritza eta Arrantza",
+   "slug": "ayudas-extraordinarias-para-compensar-a-la-flota-afectada-po-50cc1c"
+  },
+  {
+   "title": "Ayudas para investigadores o investigadoras visitantes en Clare Hall de la Universidad de Cambridge (2027-2028).",
+   "org": "Ciencia, Universidades e Innovación",
+   "area": "Investigación e innovación",
+   "dificultad": "media",
+   "perfil": "Entidades",
+   "start": "2026-12-24",
+   "end": "2027-01-25",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2027/ikercambridge/web01-a2hunib/es/",
+   "title_eu": "Cambridge Unibertsitateko Clare Hall-eko ikertzaile bisitarientzako laguntzak (2027-2028).",
+   "eu_auto": true,
+   "org_eu": "Zientzia, Unibertsitateak eta Berrikuntza",
+   "slug": "ayudas-para-investigadores-o-investigadoras-visitantes-en-cl-2bacf1"
+  },
+  {
    "title": "ISV Inversión 2027 - Ayudas a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas…",
    "org": "Alimentación, Desarrollo Rural, Agricultura y Pesca",
    "area": "Empleo y formación",
@@ -1405,6 +1419,50 @@
    "eu_auto": true,
    "org_eu": "Lanbide - Euskal Enplegu Zerbitzu Publikoa",
    "slug": "convocatoria-de-las-ayudas-para-el-desarrollo-de-proyectos-i-3dbe80"
+  },
+  {
+   "title": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Normativa 2027",
+   "org": "OSALAN - Instituto Vasco de Seguridad y Salud Laborales",
+   "area": "Empleo y formación",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2027-01-04",
+   "end": "2027-11-15",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2027/formacion-normativa-delegados-de-prevencion-2027/web01-ejeduki/es/",
+   "title_eu": "Araudiaren arloko Prebentzio Ordezkarien oinarrizko prestakuntzarako diru-laguntza 2027",
+   "eu_auto": true,
+   "org_eu": "<g id=\"630180923\"><g id=\"2055968005\">OSALAN, Laneko Segurtasun eta Osasunerako Euskal Erakundea</g></g>",
+   "slug": "subvencion-para-la-formacion-basica-de-delegados-y-delegadas-7955a9"
+  },
+  {
+   "title": "Subvención para la formación básica de Delegados y Delegadas de Prevención en el área Técnica 2027",
+   "org": "OSALAN - Instituto Vasco de Seguridad y Salud Laborales",
+   "area": "Empleo y formación",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2027-01-04",
+   "end": "2027-11-15",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2027/formacion-tecnica-delegados-de-prevencion-2027/web01-ejeduki/es/",
+   "title_eu": "2027ko Arlo Teknikoko Prebentzio Ordezkarien oinarrizko prestakuntzarako diru-laguntza",
+   "eu_auto": true,
+   "org_eu": "<g id=\"630180923\"><g id=\"2055968005\">OSALAN, Laneko Segurtasun eta Osasunerako Euskal Erakundea</g></g>",
+   "slug": "subvencion-para-la-formacion-basica-de-delegados-y-delegadas-3a8da2"
+  },
+  {
+   "title": "Procedimiento para el reconocimiento de las ayudas correspondientes al programa FSE+2021-2027 de Asistencia Material Básica correspondiente…",
+   "org": "Bienestar, Juventud y Reto Demográfico",
+   "area": "Familias y educación",
+   "dificultad": "media",
+   "perfil": "Todos",
+   "start": "2027-01-04",
+   "end": "2027-12-17",
+   "url": "https://www.euskadi.eus/ayuda_subvencion/2026/procedimiento-para-el-reconocimiento-de-las-ayudas-correspondientes-al-programa-fse+2021-2027-de-asistencia-material-basica-correspondiente-a-2027/web01-s2enple/es/",
+   "resumen": "Procedimiento para el reconocimiento de las ayudas correspondientes al programa FSE+2021-2027 de Asistencia Material Básica correspondiente a 2027",
+   "title_full": "Procedimiento para el reconocimiento de las ayudas correspondientes al programa FSE+2021-2027 de Asistencia Material Básica correspondiente a 2027",
+   "title_eu": "ESF+ 2021-2027 Oinarrizko Material Laguntza programari dagozkion laguntzak aitortzeko prozedura…",
+   "eu_auto": true,
+   "org_eu": "Ongizatea, Gazteria eta Demografia Erronka",
+   "slug": "procedimiento-para-el-reconocimiento-de-las-ayudas-correspon-31bf83"
   },
   {
    "title": "Ayudas a las actividades de información y promoción de agrupaciones productoras para el mercado comunitario 2027 - Comunicación previa",
